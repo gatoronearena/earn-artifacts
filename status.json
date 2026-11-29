@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:17:32.991Z",
+  "updatedAt": "2026-11-29T22:16:29.797Z",
   "campaigns": {
     "swamp-test": {
       "nextDueAt": "2026-11-29T00:00:00.000Z",
@@ -28,38 +28,38 @@
       "ipfs": "Qmce1agvEEZf9AQkgE8tpJdZSSEAJPbFst1EjwSETzJs3P"
     },
     "june-2": {
-      "lastBuiltEpoch": 1,
-      "lastBuiltAt": "2026-11-28T22:16:34.287Z",
+      "lastBuiltEpoch": 2,
+      "lastBuiltAt": "2026-11-29T22:16:06.167Z",
       "leaves": 377,
       "total": "10000000000000000000000000",
-      "root": "0x9210e5e4dcc5004f0a99477850a92d854a105cc9b0c1f9c6b2c171b16c84283f",
+      "root": "0xd9a5181b25b175ee9446cd0066fe60cc6b6496adc2e13bd93226a352bf2add2c",
       "window": {
-        "startLabel": "2026-11-27T22:09Z",
-        "endLabel": "2026-11-28T22:09Z",
-        "startTs": 1795817376,
-        "endTs": 1795903776,
+        "startLabel": "2026-11-28T22:09Z",
+        "endLabel": "2026-11-29T22:09Z",
+        "startTs": 1795903776,
+        "endTs": 1795990176,
         "mode": "backfill"
       },
-      "ipfs": "QmSqrdWFBc7yBSc4xVtvaCup8SCG3RhVxrR8NTR3fvRGPK",
-      "nextDueAt": "2026-11-28T22:09:36.642Z",
-      "dueEpoch": 2
+      "ipfs": "QmcefWtQV7b2fbtEwJnoBYnBEBwqp2UT4aYog7L2tigXpV",
+      "nextDueAt": "2026-11-29T22:09:36.642Z",
+      "dueEpoch": 3
     },
     "june-bonus": {
-      "lastBuiltEpoch": 1,
-      "lastBuiltAt": "2026-11-28T22:17:32.991Z",
-      "leaves": 193,
+      "lastBuiltEpoch": 2,
+      "lastBuiltAt": "2026-11-29T22:16:29.797Z",
+      "leaves": 191,
       "total": "5000000000000000000000000",
-      "root": "0x70db6eaec91d27143238f2d7a282ae5b03033d7f87bf656ceb8469660df786df",
+      "root": "0xe47474d56cdf18a772d21abe4fa5b05c5bd411acd54398ba44ddebf2d244cedd",
       "window": {
-        "startLabel": "2026-11-27T22:09Z",
-        "endLabel": "2026-11-28T22:09Z",
-        "startTs": 1795817376,
-        "endTs": 1795903776,
+        "startLabel": "2026-11-28T22:09Z",
+        "endLabel": "2026-11-29T22:09Z",
+        "startTs": 1795903776,
+        "endTs": 1795990176,
         "mode": "backfill"
       },
-      "ipfs": "QmY3ercgFFvhCkKphFtj7w1dWhUG3LNJHSvTP61R36crt6",
-      "nextDueAt": "2026-11-28T22:09:36.642Z",
-      "dueEpoch": 2
+      "ipfs": "QmbXKT2EonRRFyZ6urLVx3saunk1yWZMvS7M7ux8PiZroQ",
+      "nextDueAt": "2026-11-29T22:09:36.642Z",
+      "dueEpoch": 3
     }
   }
 }

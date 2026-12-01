@@ -4,12 +4,12 @@
  "name": "Red frogs love raves",
  "epoch": 1,
  "provisional": true,
- "asOf": "2026-12-01T06:30:58.789Z",
+ "asOf": "2026-12-01T08:45:58.383Z",
  "window": {
   "start": "2026-11-28T20:30:59.265Z",
   "end": "2026-12-05T20:30:59.265Z"
  },
- "elapsesInMs": 396000476,
+ "elapsesInMs": 387900882,
  "endsAt": "2026-12-05T20:30:59.265Z",
  "reward": {
   "token": "0xa479796434c668dce1881ed1e0d88fe87aadadb8",

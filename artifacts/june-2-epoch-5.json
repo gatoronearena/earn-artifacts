@@ -1,0 +1,81 @@
+{
+  "campaign": "0x34f7b28317491e3f4bc22ab948cea80f42b2baae56fbaf02e5dca23e0aa26ed4",
+  "name": "June",
+  "epoch": 5,
+  "leafScheme": "v2",
+  "campaignId": "0x34f7b28317491e3f4bc22ab948cea80f42b2baae56fbaf02e5dca23e0aa26ed4",
+  "joinedOnly": true,
+  "joinerCount": 35,
+  "window": {
+    "startLabel": "2026-12-01T22:09Z",
+    "endLabel": "2026-12-02T22:09Z",
+    "startTs": 1796162976,
+    "endTs": 1796249376,
+    "mode": "backfill"
+  },
+  "blocks": {
+    "startBlock": 101936402,
+    "endBlock": 102027925
+  },
+  "trackedToken": "0x23c5c447d297a2d4efd9db0d3053431a173b49fd",
+  "reward": {
+    "token": "0x23c5c447d297a2d4efd9db0d3053431a173b49fd",
+    "symbol": "JUNE",
+    "decimals": 18
+  },
+  "budget": "10000000000000000000000000",
+  "root": "0xcb638a291ab2952b8401db080f1c15104c255dff8c546b75368431f8614e37b6",
+  "leafCount": 4,
+  "total": "10000000000000000000000000",
+  "exclusions": [
+    "0x0000000000000000000000000000000000000000",
+    "0x000000000000000000000000000000000000dead"
+  ],
+  "autoExcludedContracts": [],
+  "includeContracts": [],
+  "dustCutoff": "100",
+  "capBps": 0,
+  "scriptSha": "1bc95baecc2dbbfe2b38928361124350a59f887707066572a20814977d8f730a",
+  "leaves": [
+    {
+      "index": 0,
+      "account": "0x58fef489dc3560343c1a554a73dcd3ec67562d49",
+      "amount": "7765419621976683970896058",
+      "twab": "3191757817555843343500911424",
+      "proof": [
+        "0x22c2fc1e1b7a1246dbf541a8d3a163d8a555e4842b16ae55bfa595bb620911eb",
+        "0x629813de96c3483bdb2a130799a5356e2c8713ea292d5c2762be761c2e971782"
+      ]
+    },
+    {
+      "index": 1,
+      "account": "0xfb18e8dbb1ebcda2fdfe28b89ece38151030e7b1",
+      "amount": "2225123664452905753685314",
+      "twab": "914574639462721283699010223",
+      "proof": [
+        "0x4eaccb74fa1af7b92e1cdf593ef89ee06a35cc451c13b4a7ab2b2281cf15fedc",
+        "0x629813de96c3483bdb2a130799a5356e2c8713ea292d5c2762be761c2e971782"
+      ]
+    },
+    {
+      "index": 2,
+      "account": "0xeead31aa69a5afaa902ddffaa758d8d81c992a73",
+      "amount": "5982092094363703607574",
+      "twab": "2458771082181924035568971",
+      "proof": [
+        "0xae49b0b31afdc219f7f42db43700f8a7e0fac478ed1c7531c10d2c90edbfe075",
+        "0x44f1e60c7b11e641b90ceadb7b9cb31ccf944b3187869b33b8791ec993758d8e"
+      ]
+    },
+    {
+      "index": 3,
+      "account": "0x85acaf946efbb3a2d5deb4d85b4af329f1d1a366",
+      "amount": "3474621476046571811054",
+      "twab": "1428145650729957132275027",
+      "proof": [
+        "0xf37810845386e88d5179a1d564afd2a0cc6b511be780c0b170f2b22db30c3662",
+        "0x44f1e60c7b11e641b90ceadb7b9cb31ccf944b3187869b33b8791ec993758d8e"
+      ]
+    }
+  ]
+}

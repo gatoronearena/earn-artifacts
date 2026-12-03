@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:19:42.695Z",
+  "updatedAt": "2026-12-03T22:15:38.625Z",
   "campaigns": {
     "swamp-test": {
       "nextDueAt": "2026-11-29T00:00:00.000Z",
@@ -28,21 +28,21 @@
       "ipfs": "Qmce1agvEEZf9AQkgE8tpJdZSSEAJPbFst1EjwSETzJs3P"
     },
     "june-2": {
-      "lastBuiltEpoch": 5,
-      "lastBuiltAt": "2026-12-02T22:19:40.987Z",
-      "leaves": 4,
+      "lastBuiltEpoch": 6,
+      "lastBuiltAt": "2026-12-03T22:15:38.625Z",
+      "leaves": 6,
       "total": "10000000000000000000000000",
-      "root": "0xcb638a291ab2952b8401db080f1c15104c255dff8c546b75368431f8614e37b6",
+      "root": "0xd82dcca5d2594915fe83c9c74966f40534b51cb9d43c000b5232c78fc4fcf185",
       "window": {
-        "startLabel": "2026-12-01T22:09Z",
-        "endLabel": "2026-12-02T22:09Z",
-        "startTs": 1796162976,
-        "endTs": 1796249376,
+        "startLabel": "2026-12-02T22:09Z",
+        "endLabel": "2026-12-03T22:09Z",
+        "startTs": 1796249376,
+        "endTs": 1796335776,
         "mode": "backfill"
       },
-      "ipfs": "QmdLE6P1fTBjX9VDDUuBBcbCR5VqzbWR4boNdyM9jAahPa",
-      "nextDueAt": "2026-12-02T22:09:36.642Z",
-      "dueEpoch": 6
+      "ipfs": "QmNUU2LWBioRbMtiso7iocvXmK55QXVz1nA3WtNGg2okLE",
+      "nextDueAt": "2026-12-03T22:09:36.642Z",
+      "dueEpoch": 7
     },
     "june-bonus": {
       "lastBuiltEpoch": 5,

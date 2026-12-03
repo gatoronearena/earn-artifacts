@@ -4,12 +4,12 @@
  "name": "Red frogs love raves",
  "epoch": 1,
  "provisional": true,
- "asOf": "2026-12-03T17:00:41.410Z",
+ "asOf": "2026-12-03T18:00:39.165Z",
  "window": {
   "start": "2026-11-28T20:30:59.265Z",
   "end": "2026-12-05T20:30:59.265Z"
  },
- "elapsesInMs": 185417855,
+ "elapsesInMs": 181820100,
  "endsAt": "2026-12-05T20:30:59.265Z",
  "reward": {
   "token": "0xa479796434c668dce1881ed1e0d88fe87aadadb8",
@@ -23,21 +23,21 @@
  "leaves": [
   {
    "index": 0,
-   "account": "0xfb18e8dbb1ebcda2fdfe28b89ece38151030e7b1",
-   "amount": "3816396206955343132856250",
-   "twab": "59170000000000000000000000"
+   "account": "0x7261b1bde8c01065e33fd74e9021cd5d3300156d",
+   "amount": "3654048487992749543945305",
+   "twab": "435646598518922229277339973"
   },
   {
    "index": 1,
-   "account": "0xeead31aa69a5afaa902ddffaa758d8d81c992a73",
-   "amount": "381831406418498373774444",
-   "twab": "5919973475659341112334073"
+   "account": "0xfb18e8dbb1ebcda2fdfe28b89ece38151030e7b1",
+   "amount": "496296883229629869590599",
+   "twab": "59170000000000000000000000"
   },
   {
    "index": 2,
-   "account": "0x85acaf946efbb3a2d5deb4d85b4af329f1d1a366",
-   "amount": "1772386626158493369306",
-   "twab": "27479357745579374193612"
+   "account": "0xeead31aa69a5afaa902ddffaa758d8d81c992a73",
+   "amount": "49654628777620586464096",
+   "twab": "5919973475659341112334073"
   }
  ]
 }

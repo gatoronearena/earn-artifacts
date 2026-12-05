@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:15:39.903Z",
+  "updatedAt": "2026-12-05T20:45:38.273Z",
   "campaigns": {
     "swamp-test": {
       "nextDueAt": "2026-11-29T00:00:00.000Z",
@@ -60,6 +60,23 @@
       "ipfs": "QmVG8YKFkf8M5vABHPfcWnob9qUMSwUxzdfs93zuTZDyok",
       "nextDueAt": "2026-12-02T22:09:36.642Z",
       "dueEpoch": 6
+    },
+    "red-frogs-love-raves": {
+      "lastBuiltEpoch": 1,
+      "lastBuiltAt": "2026-12-05T20:45:38.273Z",
+      "leaves": 9,
+      "total": "4200000000000000000000000",
+      "root": "0x302a3c4f9d62a9d91fffc192e9a152769b6385ca10225abdda935c852bfa90c0",
+      "window": {
+        "startLabel": "2026-11-28T20:30Z",
+        "endLabel": "2026-12-05T20:30Z",
+        "startTs": 1795897859,
+        "endTs": 1796502659,
+        "mode": "backfill"
+      },
+      "ipfs": "QmUPqv3ApVwPyzKKq9KHn7Ah7quHuw1ewaX4YtqkcqRJte",
+      "nextDueAt": "2026-12-05T20:30:59.265Z",
+      "dueEpoch": 2
     }
   }
 }

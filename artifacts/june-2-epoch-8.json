@@ -1,0 +1,146 @@
+{
+  "campaign": "0x34f7b28317491e3f4bc22ab948cea80f42b2baae56fbaf02e5dca23e0aa26ed4",
+  "name": "June",
+  "epoch": 8,
+  "leafScheme": "v2",
+  "campaignId": "0x34f7b28317491e3f4bc22ab948cea80f42b2baae56fbaf02e5dca23e0aa26ed4",
+  "joinedOnly": true,
+  "joinerCount": 46,
+  "window": {
+    "startLabel": "2026-12-04T22:09Z",
+    "endLabel": "2026-12-05T22:09Z",
+    "startTs": 1796422176,
+    "endTs": 1796508576,
+    "mode": "backfill"
+  },
+  "blocks": {
+    "startBlock": 102227660,
+    "endBlock": 102328705
+  },
+  "trackedToken": "0x23c5c447d297a2d4efd9db0d3053431a173b49fd",
+  "reward": {
+    "token": "0x23c5c447d297a2d4efd9db0d3053431a173b49fd",
+    "symbol": "JUNE",
+    "decimals": 18
+  },
+  "budget": "10000000000000000000000000",
+  "root": "0xbce4f82f4adab047c06e427d2eee835fa37b037b722c19093ffda503794c7177",
+  "leafCount": 9,
+  "total": "10000000000000000000000000",
+  "exclusions": [
+    "0x0000000000000000000000000000000000000000",
+    "0x000000000000000000000000000000000000dead"
+  ],
+  "autoExcludedContracts": [],
+  "includeContracts": [],
+  "dustCutoff": "100",
+  "capBps": 0,
+  "scriptSha": "1bc95baecc2dbbfe2b38928361124350a59f887707066572a20814977d8f730a",
+  "leaves": [
+    {
+      "index": 0,
+      "account": "0x58fef489dc3560343c1a554a73dcd3ec67562d49",
+      "amount": "5649700769324515450070866",
+      "twab": "3172320537687473154034212519",
+      "proof": [
+        "0x7777583a7fbc0b8f36ba543487067f705863257031d4c732f4c070ad350bd12f",
+        "0x4a36743cde7b52af0c7866cf678b18869248041cf643af26a09e6bc65e4b848d",
+        "0x5a40b9410fa7071df45862674960ac4898da8ac8d788cf1f10236f75d665650d",
+        "0x8559e7c78afc2ed916eaa5d482721dcbc359c9281a6b627f5d2b98a51d4757a7"
+      ]
+    },
+    {
+      "index": 1,
+      "account": "0xfb18e8dbb1ebcda2fdfe28b89ece38151030e7b1",
+      "amount": "1641988970656524997155823",
+      "twab": "921980746759583111132829454",
+      "proof": [
+        "0xc934640d2626e9213746c52cab0ea0a3881cebe29c7c4f69a6c4100a924f112d",
+        "0x4a36743cde7b52af0c7866cf678b18869248041cf643af26a09e6bc65e4b848d",
+        "0x5a40b9410fa7071df45862674960ac4898da8ac8d788cf1f10236f75d665650d",
+        "0x8559e7c78afc2ed916eaa5d482721dcbc359c9281a6b627f5d2b98a51d4757a7"
+      ]
+    },
+    {
+      "index": 2,
+      "account": "0xa327639f0285a19d872a9b7971cfe2d41505edb9",
+      "amount": "1363574034556209875821333",
+      "twab": "765650092119342033777159701",
+      "proof": [
+        "0x4e289a8f19d549fb8041999ac181d1e6c6ca7291fcd488e82d2eb2405227c4cc",
+        "0x4cb61a31fedb5c654d529487dd6fb11e7d4ca4659a85306be739dfd30008ca70",
+        "0x5a40b9410fa7071df45862674960ac4898da8ac8d788cf1f10236f75d665650d",
+        "0x8559e7c78afc2ed916eaa5d482721dcbc359c9281a6b627f5d2b98a51d4757a7"
+      ]
+    },
+    {
+      "index": 3,
+      "account": "0x6a6bb94954b870800564880670ca95acc451d644",
+      "amount": "669117395869599887624174",
+      "twab": "375711023239710080340623699",
+      "proof": [
+        "0x9cc731e1972d0eea9016dc5daa34c2685903a9e861e515a2a3e78e17d6be380b",
+        "0x4cb61a31fedb5c654d529487dd6fb11e7d4ca4659a85306be739dfd30008ca70",
+        "0x5a40b9410fa7071df45862674960ac4898da8ac8d788cf1f10236f75d665650d",
+        "0x8559e7c78afc2ed916eaa5d482721dcbc359c9281a6b627f5d2b98a51d4757a7"
+      ]
+    },
+    {
+      "index": 4,
+      "account": "0x7261b1bde8c01065e33fd74e9021cd5d3300156d",
+      "amount": "604437148909899894245875",
+      "twab": "339392909380117768068736600",
+      "proof": [
+        "0xd4817915a68ec8e250ce7584d78dbf97cccd704f9ee902833bfbec2b363ef2d1",
+        "0x866c61ba6c93abf08cff260846091bf2a3120fad942836847410465264da7b07",
+        "0x594c4b4433e3dc0fd183e6ff7e54e04e7c2a30e023937699a2408a985a26be25",
+        "0x8559e7c78afc2ed916eaa5d482721dcbc359c9281a6b627f5d2b98a51d4757a7"
+      ]
+    },
+    {
+      "index": 5,
+      "account": "0xa8d877197e6d82c3c31ff240af0dd36650bcf7bb",
+      "amount": "63985719205882783751964",
+      "twab": "35928134859396217246386151",
+      "proof": [
+        "0x8a5e8ac0a6d1a8edb2cdb3cced36eb48cc602451d339e7cf67cc2d02642756b6",
+        "0x866c61ba6c93abf08cff260846091bf2a3120fad942836847410465264da7b07",
+        "0x594c4b4433e3dc0fd183e6ff7e54e04e7c2a30e023937699a2408a985a26be25",
+        "0x8559e7c78afc2ed916eaa5d482721dcbc359c9281a6b627f5d2b98a51d4757a7"
+      ]
+    },
+    {
+      "index": 6,
+      "account": "0xeead31aa69a5afaa902ddffaa758d8d81c992a73",
+      "amount": "4379967458219065293857",
+      "twab": "2459362236944170321688078",
+      "proof": [
+        "0x8ced08f3f074db1919d5dbc9cc09cd26dbbee9dd4a473c8dc46b84a8fe66bf4a",
+        "0xd4ad85b023226fd3fce78f9d4b85a64c45d2d81eff35e6f8899c2de10d4ebfc1",
+        "0x594c4b4433e3dc0fd183e6ff7e54e04e7c2a30e023937699a2408a985a26be25",
+        "0x8559e7c78afc2ed916eaa5d482721dcbc359c9281a6b627f5d2b98a51d4757a7"
+      ]
+    },
+    {
+      "index": 7,
+      "account": "0x85acaf946efbb3a2d5deb4d85b4af329f1d1a366",
+      "amount": "2546382657102265148279",
+      "twab": "1429799971672220464538946",
+      "proof": [
+        "0xe264e2f2b95bcddfdba7191b8dbf2f3dda2fe0e4f36add8ea2cef7f0183fce34",
+        "0xd4ad85b023226fd3fce78f9d4b85a64c45d2d81eff35e6f8899c2de10d4ebfc1",
+        "0x594c4b4433e3dc0fd183e6ff7e54e04e7c2a30e023937699a2408a985a26be25",
+        "0x8559e7c78afc2ed916eaa5d482721dcbc359c9281a6b627f5d2b98a51d4757a7"
+      ]
+    },
+    {
+      "index": 8,
+      "account": "0xdd60a0a8103b7637eff7fc0265d166f21718bc67",
+      "amount": "269611362045780887829",
+      "twab": "151387426685605419394841",
+      "proof": [
+        "0x7af2950f5dbca91cce31e517533efa6ddb052807615d37776041c8dca08142a0"
+      ]
+    }
+  ]
+}

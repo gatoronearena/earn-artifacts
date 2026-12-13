@@ -1,0 +1,207 @@
+{
+  "campaign": "0x34f7b28317491e3f4bc22ab948cea80f42b2baae56fbaf02e5dca23e0aa26ed4",
+  "name": "June",
+  "epoch": 10,
+  "leafScheme": "v2",
+  "campaignId": "0x34f7b28317491e3f4bc22ab948cea80f42b2baae56fbaf02e5dca23e0aa26ed4",
+  "joinedOnly": true,
+  "joinerCount": 49,
+  "window": {
+    "startLabel": "2026-12-06T22:09Z",
+    "endLabel": "2026-12-13T22:09Z",
+    "startTs": 1796594976,
+    "endTs": 1797199776,
+    "mode": "backfill"
+  },
+  "blocks": {
+    "startBlock": 102422764,
+    "endBlock": 103037688
+  },
+  "trackedToken": "0x23c5c447d297a2d4efd9db0d3053431a173b49fd",
+  "reward": {
+    "token": "0x23c5c447d297a2d4efd9db0d3053431a173b49fd",
+    "symbol": "JUNE",
+    "decimals": 18
+  },
+  "budget": "50000000000000000000000000",
+  "root": "0xbf4c37df29694766cb26bb99edf01943eec32974e315a2b66837f7730926d555",
+  "leafCount": 14,
+  "total": "50000000000000000000000000",
+  "exclusions": [
+    "0x0000000000000000000000000000000000000000",
+    "0x000000000000000000000000000000000000dead"
+  ],
+  "autoExcludedContracts": [],
+  "includeContracts": [],
+  "dustCutoff": "100",
+  "capBps": 0,
+  "scriptSha": "1bc95baecc2dbbfe2b38928361124350a59f887707066572a20814977d8f730a",
+  "leaves": [
+    {
+      "index": 0,
+      "account": "0x58fef489dc3560343c1a554a73dcd3ec67562d49",
+      "amount": "25845113456974088980123620",
+      "twab": "3172351923585938509273068368",
+      "proof": [
+        "0xbb4354d013b22d14adadec903952d9caa3441338066ea9f29944589a2d7fe89a",
+        "0xad1468cc17b56ef3d3ef5ec7b9be1e90ec41e98cc55ad31b6a367da645a4c7f9",
+        "0xa6c3508e2eebba3a1fb26fb3fcd1bc238f527d34a78fd7ca12f928e0682e719d",
+        "0xa5a319b002351a9c53a5f244644571e2dfd692ed3eae790bbd8d7e7e8f2e58b0"
+      ]
+    },
+    {
+      "index": 1,
+      "account": "0xfb18e8dbb1ebcda2fdfe28b89ece38151030e7b1",
+      "amount": "7559521173174073352351045",
+      "twab": "927891517095902095023421062",
+      "proof": [
+        "0x75b467bfded628e9a7d7f5ec6711ec4afed43d9be1adae8c99598137c5475c95",
+        "0xad1468cc17b56ef3d3ef5ec7b9be1e90ec41e98cc55ad31b6a367da645a4c7f9",
+        "0xa6c3508e2eebba3a1fb26fb3fcd1bc238f527d34a78fd7ca12f928e0682e719d",
+        "0xa5a319b002351a9c53a5f244644571e2dfd692ed3eae790bbd8d7e7e8f2e58b0"
+      ]
+    },
+    {
+      "index": 2,
+      "account": "0xa327639f0285a19d872a9b7971cfe2d41505edb9",
+      "amount": "6237742210138810094609458",
+      "twab": "765650092119342033777159701",
+      "proof": [
+        "0xa459247e810b66c86ae52a676b8e47f6c245ad73248d4f7f31dfb225bd5ae949",
+        "0xa16d04b455aefdde956aa4319a355f4e60ab36b53d360a2150d3e68e7f5a75c9",
+        "0xa6c3508e2eebba3a1fb26fb3fcd1bc238f527d34a78fd7ca12f928e0682e719d",
+        "0xa5a319b002351a9c53a5f244644571e2dfd692ed3eae790bbd8d7e7e8f2e58b0"
+      ]
+    },
+    {
+      "index": 3,
+      "account": "0xf3417bf948712b3103caba1855ec024ab85178f6",
+      "amount": "3579478822364665885523017",
+      "twab": "439362223983564153005330905",
+      "proof": [
+        "0xbcc9e09c5aa86c12727dd27c4b4e8c58521b18b12628f47265fc29a391342afc",
+        "0xa16d04b455aefdde956aa4319a355f4e60ab36b53d360a2150d3e68e7f5a75c9",
+        "0xa6c3508e2eebba3a1fb26fb3fcd1bc238f527d34a78fd7ca12f928e0682e719d",
+        "0xa5a319b002351a9c53a5f244644571e2dfd692ed3eae790bbd8d7e7e8f2e58b0"
+      ]
+    },
+    {
+      "index": 4,
+      "account": "0x7261b1bde8c01065e33fd74e9021cd5d3300156d",
+      "amount": "2775577565399937196176397",
+      "twab": "340687567238459206727481864",
+      "proof": [
+        "0x60c735841ac26613cf42a5e58daafadab640600dc8404bf1ad284e252c7f8a81",
+        "0x8b96c9cf73303606c4e1fe99dea12f327b65ef647a3c66590e6a108a25f4302b",
+        "0x1b1f1107562c9bf670840ada6a279f2ab6ab2d1d027f49aa793b053f6d51ba20",
+        "0xa5a319b002351a9c53a5f244644571e2dfd692ed3eae790bbd8d7e7e8f2e58b0"
+      ]
+    },
+    {
+      "index": 5,
+      "account": "0x2a1855189dccc7b5c182961a0ea1304baeea7aaf",
+      "amount": "2204355251846772784804197",
+      "twab": "270573028634775646460648757",
+      "proof": [
+        "0x5359a2c02ba90d18c18e639542776d4808721df58c997861cc09a784d911890e",
+        "0x8b96c9cf73303606c4e1fe99dea12f327b65ef647a3c66590e6a108a25f4302b",
+        "0x1b1f1107562c9bf670840ada6a279f2ab6ab2d1d027f49aa793b053f6d51ba20",
+        "0xa5a319b002351a9c53a5f244644571e2dfd692ed3eae790bbd8d7e7e8f2e58b0"
+      ]
+    },
+    {
+      "index": 6,
+      "account": "0x8bb639dcde4db5dadb7b41fa36bf580c8fa0ba9f",
+      "amount": "1093654308183605698130847",
+      "twab": "134240321834149518865607191",
+      "proof": [
+        "0x04056a4c1030d429f9568d6b63576ce912744ff2a2acfeef960c85a507dcb268",
+        "0xe2ce0026ae5b636384d059857ea29f1d29102cd98965bcd6e33c7603fa3bc2ca",
+        "0x1b1f1107562c9bf670840ada6a279f2ab6ab2d1d027f49aa793b053f6d51ba20",
+        "0xa5a319b002351a9c53a5f244644571e2dfd692ed3eae790bbd8d7e7e8f2e58b0"
+      ]
+    },
+    {
+      "index": 7,
+      "account": "0x6a6bb94954b870800564880670ca95acc451d644",
+      "amount": "359237874946451026749180",
+      "twab": "44094562227730493523441852",
+      "proof": [
+        "0xecdef025aab6a3b980918cacfda593ef76a3e017c4930059ed73321d22929e7b",
+        "0xe2ce0026ae5b636384d059857ea29f1d29102cd98965bcd6e33c7603fa3bc2ca",
+        "0x1b1f1107562c9bf670840ada6a279f2ab6ab2d1d027f49aa793b053f6d51ba20",
+        "0xa5a319b002351a9c53a5f244644571e2dfd692ed3eae790bbd8d7e7e8f2e58b0"
+      ]
+    },
+    {
+      "index": 8,
+      "account": "0xa8d877197e6d82c3c31ff240af0dd36650bcf7bb",
+      "amount": "292706088134425832961524",
+      "twab": "35928134859396217246386151",
+      "proof": [
+        "0x114d2e76713809f6ab395f269083ce9a5f99e973b1e1c0a3c35ea56da9caf118",
+        "0x9477a31efbf31a278cac1a7290a694509dd4f357b07029c8538aee6b6926c67e",
+        "0xce7a2f029bda6592226a0e5cb8248707560816fcc6bb790988127749dc1d1f13",
+        "0x97af72af6e74710a1e72dd0b839d2571cb0e746274cac609d8e620c07aed79f4"
+      ]
+    },
+    {
+      "index": 9,
+      "account": "0xeead31aa69a5afaa902ddffaa758d8d81c992a73",
+      "amount": "20036394945038252292809",
+      "twab": "2459362236944170321688078",
+      "proof": [
+        "0x1b39dc79a7ca68a357e9d8a11542d05b45a4260ba195d618c2de3df3baac59a4",
+        "0x9477a31efbf31a278cac1a7290a694509dd4f357b07029c8538aee6b6926c67e",
+        "0xce7a2f029bda6592226a0e5cb8248707560816fcc6bb790988127749dc1d1f13",
+        "0x97af72af6e74710a1e72dd0b839d2571cb0e746274cac609d8e620c07aed79f4"
+      ]
+    },
+    {
+      "index": 10,
+      "account": "0x13c4289dffa82641aeadf219c090e1bd67a66150",
+      "amount": "19341586194671682098588",
+      "twab": "2374078112368003988760447",
+      "proof": [
+        "0xd6a7fa73383257247f9ed5b075eff57b487e7f6e73a1072d825ffc3edf42e770",
+        "0x69eae78b45cb08fa241ceba813819c3a3d583cdb54dcb0a5f996928f6034dbae",
+        "0xce7a2f029bda6592226a0e5cb8248707560816fcc6bb790988127749dc1d1f13",
+        "0x97af72af6e74710a1e72dd0b839d2571cb0e746274cac609d8e620c07aed79f4"
+      ]
+    },
+    {
+      "index": 11,
+      "account": "0x85acaf946efbb3a2d5deb4d85b4af329f1d1a366",
+      "amount": "11732833720637965948270",
+      "twab": "1440143711682415724632224",
+      "proof": [
+        "0x333f62568b57a2c84322ad2cd50fee15283cabbf2d5d86408aed29945f11914b",
+        "0x69eae78b45cb08fa241ceba813819c3a3d583cdb54dcb0a5f996928f6034dbae",
+        "0xce7a2f029bda6592226a0e5cb8248707560816fcc6bb790988127749dc1d1f13",
+        "0x97af72af6e74710a1e72dd0b839d2571cb0e746274cac609d8e620c07aed79f4"
+      ]
+    },
+    {
+      "index": 12,
+      "account": "0xdd60a0a8103b7637eff7fc0265d166f21718bc67",
+      "amount": "1233351567825456151735",
+      "twab": "151387426685605419394841",
+      "proof": [
+        "0xbedd65ea0b951a62426c05e39013f993b34f5e83811a593ee543513bc0af5121",
+        "0x2e4150833009d2e436163d846ff67fda275ae1f423e9d352b7d57bc16eb54f95",
+        "0x97af72af6e74710a1e72dd0b839d2571cb0e746274cac609d8e620c07aed79f4"
+      ]
+    },
+    {
+      "index": 13,
+      "account": "0x8d6d102af71e2969225922241b78916e8e2cceb5",
+      "amount": "269082408995792079313",
+      "twab": "33028452330148153475791",
+      "proof": [
+        "0xe9d711062ebfc3bf1a727c8af12a122cfac21533d8dbe90be021b56363a86677",
+        "0x2e4150833009d2e436163d846ff67fda275ae1f423e9d352b7d57bc16eb54f95",
+        "0x97af72af6e74710a1e72dd0b839d2571cb0e746274cac609d8e620c07aed79f4"
+      ]
+    }
+  ]
+}

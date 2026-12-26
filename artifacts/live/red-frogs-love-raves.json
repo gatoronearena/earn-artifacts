@@ -2,15 +2,15 @@
  "campaign": "0x9fd87ecac2fe4f98000b77e1250a831a25c103d48afa91871d6f0c061d850d87",
  "slug": "red-frogs-love-raves",
  "name": "Red frogs love raves",
- "epoch": 4,
+ "epoch": 5,
  "provisional": true,
- "asOf": "2026-12-26T20:30:55.163Z",
+ "asOf": "2026-12-26T21:30:55.903Z",
  "window": {
-  "start": "2026-12-19T20:30:59.265Z",
-  "end": "2026-12-26T20:30:59.265Z"
+  "start": "2026-12-26T20:30:59.265Z",
+  "end": "2027-01-02T20:30:59.265Z"
  },
- "elapsesInMs": 4102,
- "endsAt": "2026-12-26T20:30:59.265Z",
+ "elapsesInMs": 601203362,
+ "endsAt": "2027-01-02T20:30:59.265Z",
  "reward": {
   "token": "0xa479796434c668dce1881ed1e0d88fe87aadadb8",
   "symbol": "REDFO",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:15:17.413Z",
+  "updatedAt": "2026-12-26T20:45:53.434Z",
   "campaigns": {
     "swamp-test": {
       "nextDueAt": "2026-11-29T00:00:00.000Z",
@@ -62,21 +62,21 @@
       "dueEpoch": 6
     },
     "red-frogs-love-raves": {
-      "lastBuiltEpoch": 3,
-      "lastBuiltAt": "2026-12-19T20:45:17.278Z",
+      "lastBuiltEpoch": 4,
+      "lastBuiltAt": "2026-12-26T20:45:53.434Z",
       "leaves": 10,
       "total": "4200000000000000000000000",
-      "root": "0x9a6aebdecc09adaa294e6dced6edb1cf8ab8da40773274fba84cc94a9280226a",
+      "root": "0xbe76a1b0c6553f0c323fc5658244242d99a1d4335c97625f6481dbf69bc3e23c",
       "window": {
-        "startLabel": "2026-12-12T20:30Z",
-        "endLabel": "2026-12-19T20:30Z",
-        "startTs": 1797107459,
-        "endTs": 1797712259,
+        "startLabel": "2026-12-19T20:30Z",
+        "endLabel": "2026-12-26T20:30Z",
+        "startTs": 1797712259,
+        "endTs": 1798317059,
         "mode": "backfill"
       },
-      "ipfs": "Qmbpb1Lnxx7VzUpB7VLH9bMJXFuvQmEyyETYZFAhP3dhAX",
-      "nextDueAt": "2026-12-19T20:30:59.265Z",
-      "dueEpoch": 4
+      "ipfs": "QmXi8ySkDhonaSS8aCifMmWorN8U6w1mSJwCpdkrdA5HgA",
+      "nextDueAt": "2026-12-26T20:30:59.265Z",
+      "dueEpoch": 5
     }
   }
 }
